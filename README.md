@@ -19,7 +19,7 @@ const Sushmitha = {
   cloud_devops: ["AWS (EC2, S3)", "Docker", "Linux", "CI/CD", "Git"],
   currently_building: "ML pipelines and scalable backend systems",
   status: "Actively job hunting 🟢",
-  contact: "sushmithavashist@gmail.com"
+  contact: "sushmithavashiw@gmail.com"
 };
 ```
 
@@ -29,6 +29,7 @@ const Sushmitha = {
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
+| [hold](https://github.com/5ushh/hold) | climbing partner finder with an ai assistant that matchmakes partners, drafts intros, and answers climbing questions | React, FastAPI, AI/LLM |
 | [moth](https://github.com/5ushh/moth) | private, local-first desktop ai chat app. press a hotkey from anywhere to chat with local llms | Electron, AI/LLM, DevOps | 
 | [nyc-transit-accessibility-navigator](https://github.com/5ushh/nyc-transit-accessibility-navigator) | Wayfinding tool for all 496 NYC subway stations with ADA routing | React, FastAPI, Python |
 | [iot-health-monitor](https://github.com/5ushh/iot-health-monitor) | Real-time IoT sensor pipeline streaming 2K+ events/day | ESP32, MQTT, Python, AWS |

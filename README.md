@@ -1,6 +1,6 @@
 <h1 align="center">sush.build<span>_</span></h1>
 
-<p align="center"><code>$ whoami → Sushmitha Vashist · AI engineer · NYC</code></p>
+<p align="center"><code>$ whoami → Sushmitha Vashist · AI engineer · Software Engineer · NYC</code></p>
 <p align="center"><b>I build AI tools that still work after the demo ends.</b></p>
 
 <p align="center">
@@ -59,6 +59,7 @@ Each project has one lesson I took from it.
 
 | Project | What it does | Lesson |
 |---|---|---|
+| **[Hold](https://github.com/5ushh/hold)** | Climbing partner finder by grade, gym, and schedule, with an AI assistant that matches climbers and drafts intros | Matching by filters is easy. Making the AI's suggestions trustworthy is the hard part. |
 | **[Moth](https://github.com/5ushh/moth)** | Local-first desktop AI chat in Electron and React | Streaming is easy. Cancelling a request cleanly across IPC is the hard part. |
 | **[Misinformation Detection](https://github.com/5ushh/ai-based-misinformation-detection)** | NLP moderation with human review and audit logs | Confidence scores are not decisions. A person has to own the final call. |
 | **[Transit Navigator](https://github.com/5ushh/nyc-transit-accessibility-navigator)** | Step-free routing for all 496 NYC subway stations | Good data is most of the product. The routing code came second. |

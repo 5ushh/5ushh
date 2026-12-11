@@ -59,10 +59,10 @@ Each project has one lesson I took from it.
 
 | Project | What it does | Lesson |
 |---|---|---|
-| **Moth** | Local-first desktop AI chat in Electron and React | Streaming is easy. Cancelling a request cleanly across IPC is the hard part. |
-| **Misinformation Detection** | NLP moderation with human review and audit logs | Confidence scores are not decisions. A person has to own the final call. |
-| **Transit Navigator** | Step-free routing for all 496 NYC subway stations | Good data is most of the product. The routing code came second. |
-| **IoT Health Monitor** | Real-time sensor streaming from ESP32 over MQTT | Normalize data at the edge, or the cloud pays for every bad reading. |
+| **[Moth](https://github.com/5ushh/moth)** | Local-first desktop AI chat in Electron and React | Streaming is easy. Cancelling a request cleanly across IPC is the hard part. |
+| **[Misinformation Detection](https://github.com/5ushh/ai-based-misinformation-detection)** | NLP moderation with human review and audit logs | Confidence scores are not decisions. A person has to own the final call. |
+| **[Transit Navigator](https://github.com/5ushh/nyc-transit-accessibility-navigator)** | Step-free routing for all 496 NYC subway stations | Good data is most of the product. The routing code came second. |
+| **[IoT Health Monitor](https://github.com/5ushh/iot-health-monitor)** | Real-time sensor streaming from ESP32 over MQTT | Normalize data at the edge, or the cloud pays for every bad reading. |
 
 ## Shipped at work
 

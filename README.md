@@ -4,7 +4,7 @@
 <p align="center"><b>I build AI tools that still work after the demo ends.</b></p>
 
 <p align="center">
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/email-222?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:sushmithavashiw@gmail.com"><img src="https://img.shields.io/badge/email-222?style=flat-square&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://sushmithavashist.is-a.dev"><img src="https://img.shields.io/badge/portfolio-222?style=flat-square" /></a>
   <img src="https://img.shields.io/badge/NYU%20Tandon-MS%20'26-57068C?style=flat-square" />

@@ -59,6 +59,7 @@ Each project has one lesson I took from it.
 
 | Project | What it does | Lesson |
 |---|---|---|
+| [Bastion](https://github.com/5ushh/bastion) | Red-teams a LangGraph agent with 54 attacks (prompt injection, tool misuse, PII leaks), then adds 5 guardrail layers. Attack success dropped from 43% to 0% with 0 false positives | A system prompt is a suggestion. Real security lives in tool policies and output filters, enforced in code |
 | **[Hold](https://github.com/5ushh/hold)** | Climbing partner finder by grade, gym, and schedule, with an AI assistant that matches climbers and drafts intros | Matching by filters is easy. Making the AI's suggestions trustworthy is the hard part. |
 | **[Moth](https://github.com/5ushh/moth)** | Local-first desktop AI chat in Electron and React | Streaming is easy. Cancelling a request cleanly across IPC is the hard part. |
 | **[Misinformation Detection](https://github.com/5ushh/ai-based-misinformation-detection)** | NLP moderation with human review and audit logs | Confidence scores are not decisions. A person has to own the final call. |

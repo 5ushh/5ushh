@@ -1,6 +1,6 @@
 <h1 align="center">sush.build<span>_</span></h1>
 
-<p align="center"><code>$ whoami → Sushmitha Vashist · AI engineer · Software Engineer · NYC</code></p>
+<p align="center"><code>$ whoami → Sushmitha Vashist · AI engineer · Forward Deployed Engineer · AI Security · NYC</code></p>
 <p align="center"><b>I build AI tools that still work after the demo ends.</b></p>
 
 <p align="center">
